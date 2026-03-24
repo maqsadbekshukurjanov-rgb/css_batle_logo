@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+.mega_big_box{
+    background-color: #14313E;
+    height: 130vh;
+    position: relative;
+}
+
+.height_box{
+    height: 350px;
+    width: 100px;
+    position: absolute;
+    border-radius: 40px;
+    background-color: #FFDF00;
+    top: 200px;
+    left: 400px;
+
+}
+
+.height{
+    height: 150px;
+    width: 80px;
+    position: absolute;
+    background-color: #FFDF00;
+    top: 140px;
+    left: 430px;
+    z-index: 1;
+    border-radius: 10px;
+    transform: rotate(90deg);
+}
+.height_samaler{
+    height: 150px;
+    width: 80px;
+    position: absolute;
+    background-color: #FFDF00;
+    top: 470px;
+    left: 430px;
+    z-index: 1;
+    border-radius: 10px;
+    transform: rotate(90deg);
+}
+
+.height_box_two{
+    height: 350px;
+    width: 100px;
+    position: absolute;
+    border-radius: 40px;
+    background-color: #FFDF00;
+    top: 200px;
+    left: 1000px;
+
+}
+
+
+.height_two{
+    height: 150px;
+    width: 80px;
+    position: absolute;
+    background-color: #FFDF00;
+    top: 140px;
+    left: 985px;
+    z-index: 1;
+    border-radius: 10px;
+    transform: rotate(90deg);
+}
+
+.height_smaler_two{
+    height: 150px;
+    width: 80px;
+    position: absolute;
+    background-color: #FFDF00;
+    top: 470px;
+    left: 985px;
+    z-index: 1;
+    border-radius: 10px;
+    transform: rotate(90deg);
+}
+
+
+
+
+.sword_one{
+    width: 80px;
+    height: 400px;
+    background-color: #FFDF00;
+    border-top-left-radius: 100%;
+    border-top-right-radius: 100%;
+}
