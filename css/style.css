@@ -14,8 +14,8 @@
 }
 
 .height_box{
-    height: 350px;
-    width: 100px;
+    height: 420px;
+    width: 60px;
     position: absolute;
     border-radius: 40px;
     background-color: #FFDF00;
@@ -26,46 +26,46 @@
 
 .height{
     height: 150px;
-    width: 80px;
+    width: 50px;
     position: absolute;
     background-color: #FFDF00;
     top: 140px;
-    left: 430px;
+    left: 448px;
     z-index: 1;
     border-radius: 10px;
     transform: rotate(90deg);
 }
 .height_samaler{
     height: 150px;
-    width: 80px;
+    width: 50px;
     position: absolute;
     background-color: #FFDF00;
-    top: 470px;
-    left: 430px;
+    top: 540px;
+    left: 448px;
     z-index: 1;
     border-radius: 10px;
     transform: rotate(90deg);
 }
 
 .height_box_two{
-    height: 350px;
-    width: 100px;
+    height: 420px;
+    width: 60px;
     position: absolute;
     border-radius: 40px;
     background-color: #FFDF00;
     top: 200px;
-    left: 1000px;
+    left: 1100px;
 
 }
 
 
 .height_two{
     height: 150px;
-    width: 80px;
+    width: 50px;
     position: absolute;
     background-color: #FFDF00;
     top: 140px;
-    left: 985px;
+    left: 1060px;
     z-index: 1;
     border-radius: 10px;
     transform: rotate(90deg);
@@ -73,11 +73,11 @@
 
 .height_smaler_two{
     height: 150px;
-    width: 80px;
+    width: 50px;
     position: absolute;
     background-color: #FFDF00;
-    top: 470px;
-    left: 985px;
+    top: 540px;
+    left: 1060px;
     z-index: 1;
     border-radius: 10px;
     transform: rotate(90deg);
@@ -85,3 +85,95 @@
 
 
 
+.small_triangle{
+    width: 37px;
+    height: 40px;
+    background-color: #FFDF00;
+    position: absolute;
+    border-bottom-right-radius: 50px;
+    top: 281px;
+    left: 669px;
+    transform: rotate(-5deg);
+}
+
+.sword_one{
+    height: 300px;
+    width: 50px;
+    background-color: #FFDF00;
+    position: absolute;
+    left: 755px;
+    top: 260px;
+    transform: rotate(-40deg);
+}
+
+
+.small_sword{
+    width: 150px;
+    height: 30px;
+    background-color: #FFDF00;
+    position: absolute;
+    top: 520px;
+    left: 800px;
+    transform: rotate(-40deg);
+}
+
+.steck{
+    width: 30px;
+    height: 100px;
+    background-color: #FFDF00;
+    position: absolute;
+    top: 500px;
+    left: 880px;
+    transform: rotate(-40deg);
+}
+
+
+
+
+
+
+
+
+
+.small_triangle_two{
+    width: 37px;
+    height: 40px;
+    background-color: #FFDF00;
+    position: absolute;
+    border-bottom-right-radius: 50px;
+    top: 260px;
+    left: 865px;
+    transform: rotate(90deg);
+}
+
+
+.sword_two{
+     height: 300px;
+    width: 50px;
+    background-color: #FFDF00;
+    position: absolute;
+    left: 765px;
+    top: 240px;
+    transform: rotate(40deg);
+}
+
+.small_sword_two{
+        width: 150px;
+    height: 30px;
+    background-color: #FFDF00;
+    position: absolute;
+    top: 500px;
+    left: 615px;
+    transform: rotate(40deg);
+}
+
+
+.steck_two{
+        width: 30px;
+    height: 100px;
+    background-color: #FFDF00;
+    position: absolute;
+    top: 500px;
+    left: 640px;
+    transform: rotate(40deg);
+}
